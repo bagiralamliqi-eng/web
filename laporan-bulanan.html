@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Bulanan - KASIR</title>
+    <link rel="stylesheet" href="sty.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <img src="foto.jpeg" alt="Logo" class="logo" style="max-width: 50px;">
+                <h1>Laporan Bulanan</h1>
+            </div>
+            <div class="header-right">
+                <span id="greeting" class="greeting">Selamat datang</span>
+                <button id="logoutBtn" class="btn-secondary">Keluar</button>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="dashboard-nav">
+            <ul>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="stok.html" class="nav-link">Manajemen Stok</a></li>
+                <li><a href="tracking.html" class="nav-link">Tracking Transaksi</a></li>
+                <li class="dropdown">
+                    <a href="#" class="nav-link active">Laporan</a>
+                    <div class="dropdown-content">
+                        <a href="laporan-harian.html">Laporan Harian</a>
+                        <a href="laporan-bulanan.html">Laporan Bulanan</a>
+                        <a href="laporan-tahunan.html">Laporan Tahunan</a>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="tracking-main">
+            <h2 style="margin-bottom: 2rem; color: #2c3e50;">📈 Laporan Penjualan Bulanan</h2>
+            
+            <!-- Filter Bulan -->
+            <div class="tracking-form">
+                <div class="form-group">
+                    <label for="bulan">Pilih Bulan</label>
+                    <select id="bulan">
+                        <option value="2023-10">Oktober 2023</option>
+                        <option value="2023-09">September 2023</option>
+                        <option value="2023-08">Agustus 2023</option>
+                    </select>
+                </div>
+                <button class="btn-primary">Tampilkan Laporan</button>
+            </div>
+
+            <!-- Summary Cards -->
+            <div class="dashboard-cards" style="margin-bottom: 2rem;">
+                <div class="card">
+                    <h3>Total Penjualan Bulan Ini</h3>
+                    <p style="font-size: 1.5rem; font-weight: bold; color: #28a745;">Rp 73.500.000</p>
+                    <small style="color: #28a745;">↗ +18% dari bulan lalu</small>
+                </div>
+                <div class="card">
+                    <h3>Rata-rata Harian</h3>
+                    <p style="font-size: 1.5rem; font-weight: bold; color: #007bff;">Rp 2.450.000</p>
+                    <small style="color: #6c757d;">Per hari</small>
+                </div>
+                <div class="card">
+                    <h3>Total Transaksi</h3>
+                    <p style="font-size: 1.5rem; font-weight: bold; color: #ffc107;">1.410 transaksi</p>
+                    <small style="color: #6c757d;">Bulan ini</small>
+                </div>
+            </div>
+
+
+
+            <!-- Top Produk -->
+            <h3 style="margin-bottom: 1rem; color: #2c3e50;">🏆 Produk Terlaris Bulan Ini</h3>
+            <table class="stock-table">
+                <thead>
+                    <tr>
+                        <th>Ranking</th>
+                        <th>Produk</th>
+                        <th>Qty Terjual</th>
+                        <th>Total Penjualan</th>
+                        <th>Persentase</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🥇 1</td>
+                        <td>Sampoerna Mild</td>
+                        <td>450 pack</td>
+                        <td>Rp 9.000.000</td>
+                        <td>12.2%</td>
+                    </tr>
+                    <tr>
+                        <td>🥈 2</td>
+                        <td>Djarum Super</td>
+                        <td>320 pack</td>
+                        <td>Rp 11.200.000</td>
+                        <td>15.2%</td>
+                    </tr>
+                    <tr>
+                        <td>🥉 3</td>
+                        <td>Aqua 600ml</td>
+                        <td>1200 botol</td>
+                        <td>Rp 3.600.000</td>
+                        <td>4.9%</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Indomie Goreng</td>
+                        <td>800 pack</td>
+                        <td>Rp 2.800.000</td>
+                        <td>3.8%</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Dunhill</td>
+                        <td>280 pack</td>
+                        <td>Rp 8.400.000</td>
+                        <td>11.4%</td>
+                    </tr>
+                </tbody>
+            </table>
+
+
+        </main>
+    </div>
+
+    <script src="d.js"></script>
+    <script src="sc.js"></script>
+</body>
+</html>
